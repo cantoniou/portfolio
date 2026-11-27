@@ -62,7 +62,7 @@ h1{{font-weight:600;letter-spacing:-.03em;line-height:.9;font-size:clamp(52px,11
 .lead{{margin-top:clamp(20px,3.5vh,34px);font-size:clamp(16px,1.7vw,23px);max-width:680px;line-height:1.45;color:#57544d}}
 section.light,section.dark{{padding:clamp(60px,10vh,120px) clamp(20px,5vw,56px)}}
 section.dark{{background:#16161d;color:#f5f3ee}} section.dark .eyebrow{{color:#5aa6e6}}
-.map{{margin-top:clamp(30px,5vh,56px)}} .map img{{display:block;width:100%;height:auto;border:1px solid rgba(22,22,29,.10)}}
+.map{{margin-top:clamp(30px,5vh,56px);max-width:760px}} .map img{{display:block;width:100%;height:auto;border:1px solid rgba(22,22,29,.10)}}
 .intro{{font-size:clamp(16px,1.6vw,22px);max-width:700px;line-height:1.45;margin-bottom:clamp(30px,5vh,48px);color:#57544d}}
 section.dark .intro{{color:#cdd6e2}}
 h3{{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:400;margin:clamp(30px,5vh,46px) 0 14px;opacity:.7}}
@@ -90,7 +90,7 @@ footer a{{color:inherit}}
   <div class="eyebrow">Chair of Transportation Systems Engineering · TUM</div>
   <h1>People</h1>
   <p class="lead">The current research team, and the former members who now work in academia, industry and the public sector.</p>
-  <figure class="map"><a href="assets/people_map.png" target="_blank" rel="noopener"><img src="assets/people_map.png" width="2399" height="1350" loading="lazy" alt="World map of where the chair's current members, alumni and visiting professors come from: 57 people from 25 countries."></a></figure>
+  <figure class="map"><a href="assets/people_map.png" target="_blank" rel="noopener"><img src="assets/people_map.png" width="1600" height="2334" loading="lazy" alt="World map of where the chair's current members, alumni and visiting professors come from: 57 people from 25 countries."></a></figure>
 </div></section>
 {block("01", "Postdoctoral researchers", f"{len(postdocs)} current postdocs.", pd)}
 {block("02", "Doctoral researchers", f"{len(phds)} doctoral researchers at the chair" + (f", and {len(ext)} external doctoral candidates." if ext else "."), ph, dark=True)}
