@@ -128,16 +128,16 @@ def head_block(page, title):
         f'<meta property="og:title" content="{e(title)}">',
         f'<meta property="og:description" content="{e(desc)}">',
         f'<meta property="og:url" content="{url}">',
-        f'<meta property="og:image" content="{BASE}assets/profile.jpg">',
-        '<meta property="og:image:width" content="800">',
-        '<meta property="og:image:height" content="1000">',
-        f'<meta property="og:image:alt" content="Portrait of Prof. Dr. {NAME}">',
+        f'<meta property="og:image" content="{BASE}assets/social-card.png">',
+        '<meta property="og:image:width" content="1200">',
+        '<meta property="og:image:height" content="627">',
+        f'<meta property="og:image:alt" content="antoniou.org: Prof. Dr. {NAME}, Transportation Systems Engineering, Technical University of Munich">',
         '<meta property="og:locale" content="en_GB">',
     ]
     if ogtype == "profile":
         lines += ['<meta property="profile:first_name" content="Constantinos">',
                   '<meta property="profile:last_name" content="Antoniou">']
-    lines += ['<meta name="twitter:card" content="summary">',
+    lines += ['<meta name="twitter:card" content="summary_large_image">',
               f'<script type="application/ld+json">{jsonld(page, canon, desc)}</script>', END]
     return "\n".join(lines)
 
