@@ -291,7 +291,7 @@
       "url": "https://www.mos.ed.tum.de/en/vvs/mitarbeiterinnen/hashmatullah-sadid/"
     },
     {
-      "name": "M.Sc. Filippos Adamidis",
+      "name": "Dr. Filippos Adamidis",
       "was": "doctoral",
       "now": "Project Manager Transport Modeling",
       "where": "Kanton St. Gallen",
@@ -306,8 +306,15 @@
       "kind": "research"
     },
     {
-      "name": "M.Sc. Md. Rakibul Alam",
+      "name": "Dr. Md. Rakibul Alam",
       "was": "staff",
+      "now": "",
+      "where": "",
+      "kind": "research"
+    },
+    {
+      "name": "Dr. Mengying Fu",
+      "was": "external",
       "now": "",
       "where": "",
       "kind": "research"

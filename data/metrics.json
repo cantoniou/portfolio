@@ -1,6 +1,6 @@
 {
   "_comment": "Headline numbers. 'scopus' and 'scholar' are typed in by hand from the profile pages. 'openalex' is written by scripts/refresh_openalex.py; do not edit it by hand. Pages show Scopus for career totals and OpenAlex for the per-year chart, and say so.",
-  "as_of": "2026-11-08",
+  "as_of": "2026-12-08",
   "scopus": {
     "as_of": "2026-09-30",
     "publications": "380+",
@@ -85,12 +85,12 @@
   },
   "people": {
     "_comment": "Hand-maintained from the chair's records.",
-    "as_of": "2026-09-30",
+    "as_of": "2026-12-08",
     "researchers_today": 23,
     "postdocs": 2,
     "doctoral_researchers": 21,
     "external_doctoral_candidates": 5,
-    "alumni": 25,
+    "alumni": 26,
     "alumni_in_faculty_positions": 10,
     "doctorates_completed": "20+",
     "doctorates_in_progress": "20+",
