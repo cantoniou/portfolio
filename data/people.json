@@ -1,6 +1,6 @@
 {
   "_comment": "Team and alumni. Keep 'type' as one of: postdoc, doctoral, external, staff. Alumni 'kind': faculty, industry, public, research. The site counts these lists; metrics.json 'people' should agree with them (scripts/check_consistency.py verifies).",
-  "as_of": "2026-11-05",
+  "as_of": "2026-12-08",
   "team": [
     {
       "name": "Dr.-Ing. Mohamed Abouelela",
@@ -293,7 +293,7 @@
     {
       "name": "M.Sc. Filippos Adamidis",
       "was": "doctoral",
-      "now": "Project Manager Transport Modeling (defence pending)",
+      "now": "Project Manager Transport Modeling",
       "where": "Kanton St. Gallen",
       "kind": "public",
       "url": "https://www.mos.ed.tum.de/en/vvs/mitarbeiterinnen/filippos-adamidis/"
